@@ -1,0 +1,9 @@
+Build the round 2 entry for the make.fun competition "The Funniest Gym Excuse" (u-ronigrv-the-funniest-gym-excuse-59c7324c).
+
+R1 (rank 200/1842, score 614,947) was a legal joke — "my legs filed a restraining order after yesterday's stairs" — a familiar template, and the stairs/legal family is crowded in this field. R2 needs one sharp premise, a specific vivid detail, a turn the reader does not see coming, and the payoff landing on the last words, in a voice a real person would actually use to skip the gym.
+
+The new line: "I can't go to the gym today — I carried every grocery bag in one trip, and my fingers are still shaped like the handles."
+
+Why it wins: the one-trip grocery carry is a universal, instantly recognisable moment; the payoff is a physical, visual image (fingers still shaped like plastic-bag handles) that lands on the final words; it is a different joke family from R1 (physical comedy, not legal), it uses no stairs, no watch, no legal language, and it is original text no other account has submitted.
+
+The program writes exactly that one line (120 chars, inside the 1–200 gate) to /output/entry.txt.
